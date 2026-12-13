@@ -1,0 +1,11 @@
+model:
+  n_mels: 80
+  hidden: 128
+  dropout: 0.1
+training:
+  seed: 42
+  batch_size: 16
+  epochs: 60
+  learning_rate: 0.0005
+  patience: 8
+  num_workers: 0

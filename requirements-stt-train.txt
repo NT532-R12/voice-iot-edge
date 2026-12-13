@@ -1,0 +1,7 @@
+# Install the appropriate PyTorch CUDA wheel separately for the workstation.
+numpy>=1.26,<3
+PyYAML>=6,<7
+onnx>=1.16,<2
+onnxruntime>=1.18,<2
+edge-tts>=6.1,<8
+psutil>=6,<8

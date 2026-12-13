@@ -1,0 +1,6 @@
+# Build on the Pi after updating edge/; the existing running container is not replaced.
+FROM tienphatng237/voice-iot-edge:pi-20261208
+WORKDIR /app
+COPY requirements-pi-onnx.txt ./
+RUN pip install --no-cache-dir -r requirements-pi-onnx.txt
+COPY edge ./edge

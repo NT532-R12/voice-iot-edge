@@ -1,0 +1,9 @@
+**
+!edge/
+!edge/**
+!main.py
+!requirements-voice.txt
+!models/
+!models/language_cnn_model.pt
+**/__pycache__/
+**/*.pyc

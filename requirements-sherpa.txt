@@ -1,0 +1,2 @@
+# Additional dependency for the optional dual_zipformer prototype; install separately.
+sherpa-onnx==1.13.8

@@ -1,0 +1,12 @@
+# Runtime tối thiểu cho demo nhận WAV qua HTTP, HARDWARE_MODE=mock.
+fastapi>=0.115.0,<1
+uvicorn[standard]>=0.32.0,<1
+python-multipart>=0.0.12,<1
+pydantic>=2.9.0,<3
+pydantic-settings>=2.6.0,<3
+paho-mqtt>=2.1.0,<3
+httpx>=0.27.2,<1
+psutil>=6.1.0,<8
+numpy>=1.26.4,<3
+faster-whisper>=1.1.0,<2
+torch>=2.4.0

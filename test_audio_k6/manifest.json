@@ -1,0 +1,802 @@
+[
+  {
+    "name": "vi_01_turn_on_fan.wav",
+    "language": "vi",
+    "intent": "turn_on_fan",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Bật quạt giúp tôi"
+  },
+  {
+    "name": "vi_02_turn_on_fan.wav",
+    "language": "vi",
+    "intent": "turn_on_fan",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Mở quạt phòng lên nhé"
+  },
+  {
+    "name": "vi_03_turn_on_fan.wav",
+    "language": "vi",
+    "intent": "turn_on_fan",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-5%",
+    "text": "Làm ơn bật quạt lên"
+  },
+  {
+    "name": "vi_04_turn_on_fan.wav",
+    "language": "vi",
+    "intent": "turn_on_fan",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+5%",
+    "text": "Khởi động quạt ngay đi"
+  },
+  {
+    "name": "vi_05_turn_off_fan.wav",
+    "language": "vi",
+    "intent": "turn_off_fan",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Tắt quạt đi"
+  },
+  {
+    "name": "vi_06_turn_off_fan.wav",
+    "language": "vi",
+    "intent": "turn_off_fan",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Làm ơn tắt quạt giúp tôi"
+  },
+  {
+    "name": "vi_07_turn_off_fan.wav",
+    "language": "vi",
+    "intent": "turn_off_fan",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-5%",
+    "text": "Ngắt quạt phòng lại nhé"
+  },
+  {
+    "name": "vi_08_turn_off_fan.wav",
+    "language": "vi",
+    "intent": "turn_off_fan",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+5%",
+    "text": "Dừng quạt lại ngay"
+  },
+  {
+    "name": "vi_09_turn_on_led.wav",
+    "language": "vi",
+    "intent": "turn_on_led",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Bật đèn phòng lên"
+  },
+  {
+    "name": "vi_10_turn_on_led.wav",
+    "language": "vi",
+    "intent": "turn_on_led",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Mở đèn lên giúp tôi"
+  },
+  {
+    "name": "vi_11_turn_on_led.wav",
+    "language": "vi",
+    "intent": "turn_on_led",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-5%",
+    "text": "Bật bóng đèn lên nhé"
+  },
+  {
+    "name": "vi_12_turn_on_led.wav",
+    "language": "vi",
+    "intent": "turn_on_led",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+5%",
+    "text": "Mở đèn led trong phòng"
+  },
+  {
+    "name": "vi_13_turn_off_led.wav",
+    "language": "vi",
+    "intent": "turn_off_led",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Tắt đèn nhé"
+  },
+  {
+    "name": "vi_14_turn_off_led.wav",
+    "language": "vi",
+    "intent": "turn_off_led",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Tắt đèn phòng giúp tôi"
+  },
+  {
+    "name": "vi_15_turn_off_led.wav",
+    "language": "vi",
+    "intent": "turn_off_led",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-5%",
+    "text": "Ngắt bóng đèn đi"
+  },
+  {
+    "name": "vi_16_turn_off_led.wav",
+    "language": "vi",
+    "intent": "turn_off_led",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+5%",
+    "text": "Tắt đèn led ngay"
+  },
+  {
+    "name": "vi_17_query_temperature.wav",
+    "language": "vi",
+    "intent": "query_temperature",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Nhiệt độ phòng hiện tại bao nhiêu"
+  },
+  {
+    "name": "vi_18_query_temperature.wav",
+    "language": "vi",
+    "intent": "query_temperature",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Bây giờ nhiệt độ là bao nhiêu độ"
+  },
+  {
+    "name": "vi_19_query_temperature.wav",
+    "language": "vi",
+    "intent": "query_temperature",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-5%",
+    "text": "Kiểm tra nhiệt độ trong phòng"
+  },
+  {
+    "name": "vi_20_query_temperature.wav",
+    "language": "vi",
+    "intent": "query_temperature",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+5%",
+    "text": "Phòng đang nóng hay lạnh vậy"
+  },
+  {
+    "name": "vi_21_query_humidity.wav",
+    "language": "vi",
+    "intent": "query_humidity",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Độ ẩm hôm nay thế nào"
+  },
+  {
+    "name": "vi_22_query_humidity.wav",
+    "language": "vi",
+    "intent": "query_humidity",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Độ ẩm hiện tại là bao nhiêu"
+  },
+  {
+    "name": "vi_23_query_humidity.wav",
+    "language": "vi",
+    "intent": "query_humidity",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-5%",
+    "text": "Kiểm tra độ ẩm trong phòng"
+  },
+  {
+    "name": "vi_24_query_humidity.wav",
+    "language": "vi",
+    "intent": "query_humidity",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+5%",
+    "text": "Cho tôi biết độ ẩm phòng"
+  },
+  {
+    "name": "vi_25_query_light.wav",
+    "language": "vi",
+    "intent": "query_light",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Cường độ ánh sáng hiện tại bao nhiêu"
+  },
+  {
+    "name": "vi_26_query_light.wav",
+    "language": "vi",
+    "intent": "query_light",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Độ sáng trong phòng thế nào"
+  },
+  {
+    "name": "vi_27_query_light.wav",
+    "language": "vi",
+    "intent": "query_light",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-5%",
+    "text": "Kiểm tra ánh sáng phòng giúp tôi"
+  },
+  {
+    "name": "vi_28_query_environment.wav",
+    "language": "vi",
+    "intent": "query_environment",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Thông số môi trường phòng hiện tại"
+  },
+  {
+    "name": "vi_29_query_environment.wav",
+    "language": "vi",
+    "intent": "query_environment",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Tình hình phòng bây giờ ra sao"
+  },
+  {
+    "name": "vi_30_query_environment.wav",
+    "language": "vi",
+    "intent": "query_environment",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-5%",
+    "text": "Đọc dữ liệu cảm biến trong phòng"
+  },
+  {
+    "name": "vi_31_query_device_status.wav",
+    "language": "vi",
+    "intent": "query_device_status",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "text": "Trạng thái thiết bị hiện tại thế nào"
+  },
+  {
+    "name": "vi_32_query_device_status.wav",
+    "language": "vi",
+    "intent": "query_device_status",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "text": "Kiểm tra tình trạng các thiết bị"
+  },
+  {
+    "name": "vi_33_query_device_status.wav",
+    "language": "vi",
+    "intent": "query_device_status",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-5%",
+    "text": "Thiết bị nào đang bật vậy"
+  },
+  {
+    "name": "vi_34_query_device_status.wav",
+    "language": "vi",
+    "intent": "query_device_status",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+5%",
+    "text": "Cho xem trạng thái thiết bị phòng"
+  },
+  {
+    "name": "en_01_turn_on_fan.wav",
+    "language": "en",
+    "intent": "turn_on_fan",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Please turn on the fan"
+  },
+  {
+    "name": "en_02_turn_on_fan.wav",
+    "language": "en",
+    "intent": "turn_on_fan",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Switch on the fan now"
+  },
+  {
+    "name": "en_03_turn_on_fan.wav",
+    "language": "en",
+    "intent": "turn_on_fan",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Could you start the fan"
+  },
+  {
+    "name": "en_04_turn_on_fan.wav",
+    "language": "en",
+    "intent": "turn_on_fan",
+    "voice": "en-US-JennyNeural",
+    "rate": "+5%",
+    "text": "Enable the room fan please"
+  },
+  {
+    "name": "en_05_turn_off_fan.wav",
+    "language": "en",
+    "intent": "turn_off_fan",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Switch off the fan now"
+  },
+  {
+    "name": "en_06_turn_off_fan.wav",
+    "language": "en",
+    "intent": "turn_off_fan",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Please turn off the fan"
+  },
+  {
+    "name": "en_07_turn_off_fan.wav",
+    "language": "en",
+    "intent": "turn_off_fan",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Stop the fan right now"
+  },
+  {
+    "name": "en_08_turn_off_fan.wav",
+    "language": "en",
+    "intent": "turn_off_fan",
+    "voice": "en-US-GuyNeural",
+    "rate": "+5%",
+    "text": "Shut off the bedroom fan"
+  },
+  {
+    "name": "en_09_turn_on_led.wav",
+    "language": "en",
+    "intent": "turn_on_led",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Turn on the light"
+  },
+  {
+    "name": "en_10_turn_on_led.wav",
+    "language": "en",
+    "intent": "turn_on_led",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Switch on the LED light"
+  },
+  {
+    "name": "en_11_turn_on_led.wav",
+    "language": "en",
+    "intent": "turn_on_led",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Please turn on the lamp"
+  },
+  {
+    "name": "en_12_turn_on_led.wav",
+    "language": "en",
+    "intent": "turn_on_led",
+    "voice": "en-US-JennyNeural",
+    "rate": "+5%",
+    "text": "Enable the room lights now"
+  },
+  {
+    "name": "en_13_turn_off_led.wav",
+    "language": "en",
+    "intent": "turn_off_led",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Turn off the LED"
+  },
+  {
+    "name": "en_14_turn_off_led.wav",
+    "language": "en",
+    "intent": "turn_off_led",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Switch off the light please"
+  },
+  {
+    "name": "en_15_turn_off_led.wav",
+    "language": "en",
+    "intent": "turn_off_led",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Turn off the room lamp"
+  },
+  {
+    "name": "en_16_turn_off_led.wav",
+    "language": "en",
+    "intent": "turn_off_led",
+    "voice": "en-US-GuyNeural",
+    "rate": "+5%",
+    "text": "Disable the LED light"
+  },
+  {
+    "name": "en_17_query_temperature.wav",
+    "language": "en",
+    "intent": "query_temperature",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "What is the temperature"
+  },
+  {
+    "name": "en_18_query_temperature.wav",
+    "language": "en",
+    "intent": "query_temperature",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Check the current room temperature"
+  },
+  {
+    "name": "en_19_query_temperature.wav",
+    "language": "en",
+    "intent": "query_temperature",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "How hot is the room right now"
+  },
+  {
+    "name": "en_20_query_temperature.wav",
+    "language": "en",
+    "intent": "query_temperature",
+    "voice": "en-US-JennyNeural",
+    "rate": "+5%",
+    "text": "Tell me the room temperature"
+  },
+  {
+    "name": "en_21_query_humidity.wav",
+    "language": "en",
+    "intent": "query_humidity",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "What is the current humidity"
+  },
+  {
+    "name": "en_22_query_humidity.wav",
+    "language": "en",
+    "intent": "query_humidity",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Check the humidity level please"
+  },
+  {
+    "name": "en_23_query_humidity.wav",
+    "language": "en",
+    "intent": "query_humidity",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "How humid is the room today"
+  },
+  {
+    "name": "en_24_query_light.wav",
+    "language": "en",
+    "intent": "query_light",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "What is the light level"
+  },
+  {
+    "name": "en_25_query_light.wav",
+    "language": "en",
+    "intent": "query_light",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Check the room brightness please"
+  },
+  {
+    "name": "en_26_query_light.wav",
+    "language": "en",
+    "intent": "query_light",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "How many lux is the light level"
+  },
+  {
+    "name": "en_27_query_environment.wav",
+    "language": "en",
+    "intent": "query_environment",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "Check the room environment condition"
+  },
+  {
+    "name": "en_28_query_environment.wav",
+    "language": "en",
+    "intent": "query_environment",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Read all sensor values in the room"
+  },
+  {
+    "name": "en_29_query_environment.wav",
+    "language": "en",
+    "intent": "query_environment",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Tell me the current room condition"
+  },
+  {
+    "name": "en_30_query_device_status.wav",
+    "language": "en",
+    "intent": "query_device_status",
+    "voice": "en-US-GuyNeural",
+    "rate": "+0%",
+    "text": "What is the device status"
+  },
+  {
+    "name": "en_31_query_device_status.wav",
+    "language": "en",
+    "intent": "query_device_status",
+    "voice": "en-US-JennyNeural",
+    "rate": "+0%",
+    "text": "Check the status of all devices"
+  },
+  {
+    "name": "en_32_query_device_status.wav",
+    "language": "en",
+    "intent": "query_device_status",
+    "voice": "en-US-AriaNeural",
+    "rate": "-5%",
+    "text": "Tell me what is on right now"
+  },
+  {
+    "name": "en_33_query_device_status.wav",
+    "language": "en",
+    "intent": "query_device_status",
+    "voice": "en-US-GuyNeural",
+    "rate": "+5%",
+    "text": "Show current device status"
+  },
+  {
+    "name": "ja_01_turn_on_fan.wav",
+    "language": "ja",
+    "intent": "turn_on_fan",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "扇風機をつけてください"
+  },
+  {
+    "name": "ja_02_turn_on_fan.wav",
+    "language": "ja",
+    "intent": "turn_on_fan",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "扇風機をオンにして"
+  },
+  {
+    "name": "ja_03_turn_on_fan.wav",
+    "language": "ja",
+    "intent": "turn_on_fan",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "-5%",
+    "text": "ファンをつけてください"
+  },
+  {
+    "name": "ja_04_turn_on_fan.wav",
+    "language": "ja",
+    "intent": "turn_on_fan",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+5%",
+    "text": "扇風機を回してください"
+  },
+  {
+    "name": "ja_05_turn_off_fan.wav",
+    "language": "ja",
+    "intent": "turn_off_fan",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "扇風機を消して"
+  },
+  {
+    "name": "ja_06_turn_off_fan.wav",
+    "language": "ja",
+    "intent": "turn_off_fan",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "扇風機を止めてください"
+  },
+  {
+    "name": "ja_07_turn_off_fan.wav",
+    "language": "ja",
+    "intent": "turn_off_fan",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "text": "ファンをオフにしてください"
+  },
+  {
+    "name": "ja_08_turn_off_fan.wav",
+    "language": "ja",
+    "intent": "turn_off_fan",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+5%",
+    "text": "扇風機を消してください"
+  },
+  {
+    "name": "ja_09_turn_on_led.wav",
+    "language": "ja",
+    "intent": "turn_on_led",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "電気をつけて"
+  },
+  {
+    "name": "ja_10_turn_on_led.wav",
+    "language": "ja",
+    "intent": "turn_on_led",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "照明をつけてください"
+  },
+  {
+    "name": "ja_11_turn_on_led.wav",
+    "language": "ja",
+    "intent": "turn_on_led",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "-5%",
+    "text": "ライトをオンにしてください"
+  },
+  {
+    "name": "ja_12_turn_on_led.wav",
+    "language": "ja",
+    "intent": "turn_on_led",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+5%",
+    "text": "部屋の電気をつけて"
+  },
+  {
+    "name": "ja_13_turn_off_led.wav",
+    "language": "ja",
+    "intent": "turn_off_led",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "照明を消してください"
+  },
+  {
+    "name": "ja_14_turn_off_led.wav",
+    "language": "ja",
+    "intent": "turn_off_led",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "電気を消してください"
+  },
+  {
+    "name": "ja_15_turn_off_led.wav",
+    "language": "ja",
+    "intent": "turn_off_led",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "text": "ライトをオフにして"
+  },
+  {
+    "name": "ja_16_turn_off_led.wav",
+    "language": "ja",
+    "intent": "turn_off_led",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+5%",
+    "text": "部屋の電気を消して"
+  },
+  {
+    "name": "ja_17_query_temperature.wav",
+    "language": "ja",
+    "intent": "query_temperature",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "今の温度を教えて"
+  },
+  {
+    "name": "ja_18_query_temperature.wav",
+    "language": "ja",
+    "intent": "query_temperature",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "現在の気温はどうですか"
+  },
+  {
+    "name": "ja_19_query_temperature.wav",
+    "language": "ja",
+    "intent": "query_temperature",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "-5%",
+    "text": "部屋の温度を教えてください"
+  },
+  {
+    "name": "ja_20_query_temperature.wav",
+    "language": "ja",
+    "intent": "query_temperature",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+5%",
+    "text": "今何度ですか"
+  },
+  {
+    "name": "ja_21_query_humidity.wav",
+    "language": "ja",
+    "intent": "query_humidity",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "湿度はどうですか"
+  },
+  {
+    "name": "ja_22_query_humidity.wav",
+    "language": "ja",
+    "intent": "query_humidity",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "今の湿度を教えてください"
+  },
+  {
+    "name": "ja_23_query_humidity.wav",
+    "language": "ja",
+    "intent": "query_humidity",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "text": "部屋の湿度を教えて"
+  },
+  {
+    "name": "ja_24_query_light.wav",
+    "language": "ja",
+    "intent": "query_light",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "部屋の明るさはどうですか"
+  },
+  {
+    "name": "ja_25_query_light.wav",
+    "language": "ja",
+    "intent": "query_light",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "照度を教えてください"
+  },
+  {
+    "name": "ja_26_query_light.wav",
+    "language": "ja",
+    "intent": "query_light",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "-5%",
+    "text": "今の明るさを教えて"
+  },
+  {
+    "name": "ja_27_query_environment.wav",
+    "language": "ja",
+    "intent": "query_environment",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "部屋の状態を教えてください"
+  },
+  {
+    "name": "ja_28_query_environment.wav",
+    "language": "ja",
+    "intent": "query_environment",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "センサーの環境を確認して"
+  },
+  {
+    "name": "ja_29_query_environment.wav",
+    "language": "ja",
+    "intent": "query_environment",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "text": "今の環境を教えて"
+  },
+  {
+    "name": "ja_30_query_device_status.wav",
+    "language": "ja",
+    "intent": "query_device_status",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%",
+    "text": "デバイスの状態を確認して"
+  },
+  {
+    "name": "ja_31_query_device_status.wav",
+    "language": "ja",
+    "intent": "query_device_status",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+0%",
+    "text": "今の機器の状況はどうですか"
+  },
+  {
+    "name": "ja_32_query_device_status.wav",
+    "language": "ja",
+    "intent": "query_device_status",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "-5%",
+    "text": "何がついているか教えて"
+  },
+  {
+    "name": "ja_33_query_device_status.wav",
+    "language": "ja",
+    "intent": "query_device_status",
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "+5%",
+    "text": "機器のステータスを教えて"
+  }
+]

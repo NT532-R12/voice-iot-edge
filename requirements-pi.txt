@@ -1,0 +1,16 @@
+# Hardware GPIO & Sensors (Raspberry Pi 4B)
+gpiozero>=2.0.1
+RPi.GPIO>=0.7.1
+adafruit-blinka>=8.47.0
+adafruit-circuitpython-dht>=4.0.4
+adafruit-circuitpython-bme280>=2.6.25
+smbus2>=0.4.3
+
+# Audio capture
+sounddevice>=0.5.1
+numpy>=1.26.4
+
+# Edge AI (Speech-to-Text & optional 1D CNN)
+faster-whisper>=1.1.0
+# torch>=2.4.0
+# torchaudio>=2.4.0

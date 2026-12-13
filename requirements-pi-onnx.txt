@@ -1,0 +1,3 @@
+# Standalone custom STT runtime; the existing language-ID CNN still needs torch.
+numpy>=1.26,<3
+onnxruntime>=1.18,<2
