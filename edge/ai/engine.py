@@ -221,10 +221,16 @@ class InferenceRouter:
         psutil.cpu_percent(interval=None)
         audio_size = wav_path.stat().st_size
 
+        effective_hint = language_hint
+        if not effective_hint:
+            cnn_lang, _ = self.lang_id.predict(wav_path)
+            if cnn_lang in {"vi", "en", "ja"}:
+                effective_hint = cnn_lang
+
         res = self.http_client.send_voice_audio(
             wav_path=wav_path,
             device_id=self.settings.device_id,
-            language_hint=language_hint,
+            language_hint=effective_hint,
             execute=False,  # Gateway executes locally & sends ACK/status uniformly
         )
         e2e_ms = round((time.perf_counter() - t0) * 1000.0, 2)

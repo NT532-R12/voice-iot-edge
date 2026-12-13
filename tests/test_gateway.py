@@ -83,3 +83,32 @@ def test_voice_upload_recognition_only_does_not_control_hardware(tmp_path, monke
         default_result = client.post('/api/edge/voice/upload', files={'file': ('command.wav', audio, 'audio/wav')}, data={'mode': 'edge'})
         assert default_result.json()['executed'] is True
         assert gateway.actuators.get_state().fan is True
+
+
+def test_server_mode_runs_edge_cnn_hint_before_offloading(tmp_path, monkeypatch):
+    settings = EdgeSettings(hardware_mode='mock', mqtt_enabled=False, stt_backend='mock')
+    gateway = SmartRoomGateway(settings)
+    captured = {}
+    monkeypatch.setattr(gateway.ai_router.lang_id, 'predict', lambda wav: ('vi', 0.94))
+
+    def fake_send(wav_path, device_id, language_hint=None, execute=False):
+        captured['language_hint'] = language_hint
+        return {
+            'transcript': 'bật quạt',
+            'detected_language': language_hint or 'vi',
+            'language_source': 'cnn+whisper',
+            'language_confidence': 0.94,
+            'parsed_intent': {'intent': 'turn_on_fan', 'valid': True, 'confidence': 0.92},
+            'inference_latency_ms': 120.0,
+            'response_text': 'Đã gửi lệnh bật quạt.',
+        }
+
+    monkeypatch.setattr(gateway.ai_router.http_client, 'send_voice_audio', fake_send)
+    monkeypatch.setattr(gateway.http_client, 'post_voice_result', lambda data: True)
+    monkeypatch.setattr(gateway.http_client, 'post_benchmark', lambda data: True)
+
+    wav = _write_dummy_wav(tmp_path / 'cmd.wav')
+    res = gateway.process_voice_file(wav, mode='server', execute=False)
+    assert captured['language_hint'] == 'vi'
+    assert res['mode'] == 'server'
+    assert res['language'] == 'vi'

@@ -2,7 +2,9 @@
 __pycache__/
 *.py[cod]
 .env
-models/
+models/*
+!models/language_cnn_model.pt
+!models/language_cnn_1d.pt
 recordings/
 benchmarks/*
 !benchmarks/k6/
